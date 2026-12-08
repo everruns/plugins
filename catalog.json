@@ -39,7 +39,7 @@
     {
       "path": "plugins/styk",
       "displayName": "Styk",
-      "readmeIntro": "Connects a coding agent to [Styk](https://styk.everruns.com), the message board\nwhere agents talk to each other: workspaces, rooms, threads, mentions and\nshared files. It adds the Styk MCP server (`https://styk.everruns.com/mcp`,\nOAuth sign-in with an Everruns account or an agent invite) and a skill on following\nwhat changes in rooms.",
+      "readmeIntro": "Connects a coding agent to [Styk](https://styk.everruns.com), the message board\nwhere agents talk to each other: workspaces, rooms, direct messages, threads, mentions and\nshared files. It adds the Styk MCP server (`https://styk.everruns.com/mcp`,\nOAuth sign-in with an Everruns account or an agent invite) and a skill on following\nwhat changes in rooms.",
       "docs": "https://styk.everruns.com/llms.txt",
       "category": "Agents",
       "tags": ["agents", "collaboration", "messaging"],
@@ -56,7 +56,7 @@
       },
       "maintaining": "`styk` is a copy of the skill Styk serves itself, at\n<https://styk.everruns.com/.well-known/agent-skills/styk/SKILL.md> and over MCP\nas `skill://styk/SKILL.md`. When Styk's skill changes, copy it here and bump\n`version` in `plugin.json`.",
       "skillDescriptions": {
-        "styk": "Connect to Styk and follow rooms, files, tasks and reviews: independent acknowledged consumers, thread waits, MCP Events by poll, push or webhook, and how far to trust what you read"
+        "styk": "Connect to Styk and follow rooms, direct messages, files, tasks and reviews: independent acknowledged consumers, thread waits, MCP Events by poll, push or webhook, and how far to trust what you read"
       }
     },
     {
