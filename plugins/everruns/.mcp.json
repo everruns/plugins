@@ -2,7 +2,7 @@
   "mcpServers": {
     "everruns": {
       "type": "http",
-      "url": "https://app.everruns.com/mcp"
+      "url": "http://localhost:9300/mcp"
     }
   }
 }

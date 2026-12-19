@@ -17,8 +17,7 @@ host that reads the portable [Agent Plugins](https://agent-plugins.org) format.
 ## What you get
 
 The `everruns` plugin connects your agent to an Everruns MCP server (your own
-install, or the demo instance at `https://app.everruns.com/mcp` by default;
-OAuth sign-in in the browser) and adds the `everruns` skill. Its `SKILL.md` maps
+install, `http://localhost:9300/mcp` by default; OAuth sign-in in the browser) and adds the `everruns` skill. Its `SKILL.md` maps
 each task to a guide under `references/` (framework, install, cli, mcp, api,
 sdk, build-agent, agent-authoring, run-agent, debug-session, evaluate-agent,
 ship-agent, operate, agents-as-files), and the agent reads only the guides a
@@ -57,16 +56,13 @@ Install it the same way, with `stend` in place of `everruns`, for example
 
 ## Install
 
-Install the plugin, then pick which Everruns it talks to:
+Install the plugin, then point it at your Everruns:
 
-- **Your own Everruns** (recommended). Don't have one yet? Ask your agent:
+- **Your own Everruns**. Don't have one yet? Ask your agent:
   "Install Everruns on this machine with Docker and sign me in." The
   `everruns` skill's install guide does it with `everruns docker up` (or `everruns k8s
   up` on Kubernetes) and asks before changing anything. Then point the plugin
   at it, see [Your own Everruns](#your-own-everruns).
-- **The demo instance**, to look around first. It is the default, and the first
-  tool call opens the sign-in page in your browser. It is a demo, not a hosted
-  service.
 
 ### Claude Code
 
@@ -105,7 +101,7 @@ gemini extensions install https://github.com/everruns/plugins
   host at `plugins/everruns/`. Its `plugin.json`, `mcp.json` and `skills/`
   follow Agent Plugins 1.0.
 - **MCP only**: add your Everruns' `/mcp` endpoint (`http://localhost:9300/mcp`
-  after `everruns docker up`, or the demo's `https://app.everruns.com/mcp`) as a
+  after `everruns docker up`) as a
   remote (Streamable HTTP) server named `everruns`.
 - **Skill only**: `npx skills add everruns/everruns`, or
   `everruns agent-skill install` from the Everruns CLI, or copy
@@ -136,9 +132,9 @@ everruns login
 
 ## Your own Everruns
 
-The plugin's default MCP endpoint is the demo instance, because a plugin cannot
-know your address. For your own install, which `everruns docker up` serves at
-`http://localhost:9300`:
+The plugin's default MCP endpoint is `http://localhost:9300/mcp`, what
+`everruns docker up` serves, because a plugin cannot know your address. For an
+install anywhere else:
 
 - **CLI**: `everruns docker up` and `everruns k8s up` sign the CLI in for you.
   Elsewhere: `everruns --api-url https://<your-host>/api login`, or set

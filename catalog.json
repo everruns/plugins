@@ -15,14 +15,14 @@
     {
       "path": "plugins/everruns",
       "displayName": "Everruns",
-      "readmeIntro": "Lets a coding agent build with the [Everruns](https://everruns.com) Framework, install\nEverruns on your own machines, and build, run, debug and ship agents on it. It adds\nthe `everruns` skill, whose guides load only when a task needs them, and an Everruns\nMCP connection (the demo instance at `https://app.everruns.com/mcp` by default; point\nit at your own install).",
+      "readmeIntro": "Lets a coding agent build with the [Everruns](https://everruns.com) Framework, install\nEverruns on your own machines, and build, run, debug and ship agents on it. It adds\nthe `everruns` skill, whose guides load only when a task needs them, and an Everruns\nMCP connection (`http://localhost:9300/mcp`, what `everruns docker up` serves, by\ndefault; point it at your own install).",
       "docs": "https://everruns.com/docs/getting-started/use-in-ai-tools/",
       "category": "Agents",
       "tags": ["agents", "automation", "developer-tools"],
       "logo": "assets/everruns.png",
       "codex": {
         "shortDescription": "Run, build, debug, evaluate and ship Everruns agents.",
-        "longDescription": "Use Everruns from Codex to hand tasks to your agents, create and change agents, debug and evaluate them, keep agent definitions as files in your repository, publish agents to Slack, the web, A2A and other channels, and check spend and health. Signs in with OAuth to your own Everruns, or to the demo instance.",
+        "longDescription": "Use Everruns from Codex to hand tasks to your agents, create and change agents, debug and evaluate them, keep agent definitions as files in your repository, publish agents to Slack, the web, A2A and other channels, and check spend and health. Signs in with OAuth to your own Everruns.",
         "capabilities": ["Interactive", "Write"],
         "defaultPrompt": [
           "Create an Everruns agent that summarizes Hacker News every morning, run it once, and show me the result."

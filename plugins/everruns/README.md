@@ -3,8 +3,8 @@
 Lets a coding agent build with the [Everruns](https://everruns.com) Framework, install
 Everruns on your own machines, and build, run, debug and ship agents on it. It adds
 the `everruns` skill, whose guides load only when a task needs them, and an Everruns
-MCP connection (the demo instance at `https://app.everruns.com/mcp` by default; point
-it at your own install).
+MCP connection (`http://localhost:9300/mcp`, what `everruns docker up` serves, by
+default; point it at your own install).
 
 | Skill | Your agent can… |
 |---|---|

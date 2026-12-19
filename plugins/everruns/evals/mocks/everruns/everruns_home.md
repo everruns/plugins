@@ -1,1 +1,1 @@
-{"url": "https://app.everruns.com/", "note": "Open this link to answer pending questions and approvals."}
+{"url": "http://localhost:9300/", "note": "Open this link to answer pending questions and approvals."}
